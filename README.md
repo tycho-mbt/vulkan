@@ -1,5 +1,7 @@
 # laplaceliu/tycho_vulkan
 
+> Part of the [Tycho](https://github.com/tycho-mbt/tycho) graphics stack — mounted there as the `vulkan/` submodule.
+
 Pure-MoonBit Vulkan bindings generated directly from Khronos `vk.xml` (Vulkan-Headers 1.4.363).
 
 `1.4.363` is the Khronos header/spec revision used at **generation time**, not a requirement on the machine that consumes this package: headers are vendored in-package and every command is resolved at runtime via `vkGetInstanceProcAddr` / `vkGetDeviceProcAddr`, so any Vulkan loader ≥ 1.0 works and no LunarG Vulkan SDK is needed. Applications built on `laplaceliu/tycho` additionally need a Vulkan **1.3+** driver (dynamic rendering + synchronization2).
