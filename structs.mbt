@@ -8306,6 +8306,42 @@ extern "c" fn VkSurfaceCapabilitiesKHR::get_supportedUsageFlags_at_ffi(self : Vk
 pub fn VkSurfaceCapabilitiesKHR::get_supportedUsageFlags_at(self : VkSurfaceCapabilitiesKHR, i : Int32) -> UInt32 { self.get_supportedUsageFlags_at_ffi(i) }
 
 ///|
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::new_ffi() -> VkAndroidSurfaceCreateInfoKHR = "tycho_VkAndroidSurfaceCreateInfoKHR_new"
+pub fn VkAndroidSurfaceCreateInfoKHR::new() -> VkAndroidSurfaceCreateInfoKHR { VkAndroidSurfaceCreateInfoKHR::new_ffi() }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::free_ffi(self : VkAndroidSurfaceCreateInfoKHR) = "tycho_VkAndroidSurfaceCreateInfoKHR_free"
+pub fn VkAndroidSurfaceCreateInfoKHR::free(self : VkAndroidSurfaceCreateInfoKHR) -> Unit { self.free_ffi() }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::array_ffi(n : Int32) -> VkAndroidSurfaceCreateInfoKHR = "tycho_VkAndroidSurfaceCreateInfoKHR_array"
+pub fn VkAndroidSurfaceCreateInfoKHR::array(n : Int32) -> VkAndroidSurfaceCreateInfoKHR { VkAndroidSurfaceCreateInfoKHR::array_ffi(n) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::as_ptr_ffi(self : VkAndroidSurfaceCreateInfoKHR) -> UInt64 = "tycho_as_ptr"
+pub fn VkAndroidSurfaceCreateInfoKHR::as_ptr(self : VkAndroidSurfaceCreateInfoKHR) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::from_ptr_ffi(p : UInt64) -> VkAndroidSurfaceCreateInfoKHR = "tycho_from_ptr"
+pub fn VkAndroidSurfaceCreateInfoKHR::from_ptr(p : UInt64) -> VkAndroidSurfaceCreateInfoKHR { VkAndroidSurfaceCreateInfoKHR::from_ptr_ffi(p) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::set_pNext_ffi(self : VkAndroidSurfaceCreateInfoKHR, v : UInt64) = "tycho_VkAndroidSurfaceCreateInfoKHR_set_pNext"
+pub fn VkAndroidSurfaceCreateInfoKHR::set_pNext(self : VkAndroidSurfaceCreateInfoKHR, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::get_pNext_ffi(self : VkAndroidSurfaceCreateInfoKHR) -> UInt64 = "tycho_VkAndroidSurfaceCreateInfoKHR_get_pNext"
+pub fn VkAndroidSurfaceCreateInfoKHR::get_pNext(self : VkAndroidSurfaceCreateInfoKHR) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::set_pNext_at_ffi(self : VkAndroidSurfaceCreateInfoKHR, i : Int32, v : UInt64) = "tycho_VkAndroidSurfaceCreateInfoKHR_set_pNext_at"
+pub fn VkAndroidSurfaceCreateInfoKHR::set_pNext_at(self : VkAndroidSurfaceCreateInfoKHR, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::get_pNext_at_ffi(self : VkAndroidSurfaceCreateInfoKHR, i : Int32) -> UInt64 = "tycho_VkAndroidSurfaceCreateInfoKHR_get_pNext_at"
+pub fn VkAndroidSurfaceCreateInfoKHR::get_pNext_at(self : VkAndroidSurfaceCreateInfoKHR, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::set_flags_ffi(self : VkAndroidSurfaceCreateInfoKHR, v : UInt32) = "tycho_VkAndroidSurfaceCreateInfoKHR_set_flags"
+pub fn VkAndroidSurfaceCreateInfoKHR::set_flags(self : VkAndroidSurfaceCreateInfoKHR, v : UInt32) -> Unit { self.set_flags_ffi(v) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::get_flags_ffi(self : VkAndroidSurfaceCreateInfoKHR) -> UInt32 = "tycho_VkAndroidSurfaceCreateInfoKHR_get_flags"
+pub fn VkAndroidSurfaceCreateInfoKHR::get_flags(self : VkAndroidSurfaceCreateInfoKHR) -> UInt32 { self.get_flags_ffi() }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::set_flags_at_ffi(self : VkAndroidSurfaceCreateInfoKHR, i : Int32, v : UInt32) = "tycho_VkAndroidSurfaceCreateInfoKHR_set_flags_at"
+pub fn VkAndroidSurfaceCreateInfoKHR::set_flags_at(self : VkAndroidSurfaceCreateInfoKHR, i : Int32, v : UInt32) -> Unit { self.set_flags_at_ffi(i, v) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::get_flags_at_ffi(self : VkAndroidSurfaceCreateInfoKHR, i : Int32) -> UInt32 = "tycho_VkAndroidSurfaceCreateInfoKHR_get_flags_at"
+pub fn VkAndroidSurfaceCreateInfoKHR::get_flags_at(self : VkAndroidSurfaceCreateInfoKHR, i : Int32) -> UInt32 { self.get_flags_at_ffi(i) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::set_window_ffi(self : VkAndroidSurfaceCreateInfoKHR, v : UInt64) = "tycho_VkAndroidSurfaceCreateInfoKHR_set_window"
+pub fn VkAndroidSurfaceCreateInfoKHR::set_window(self : VkAndroidSurfaceCreateInfoKHR, v : UInt64) -> Unit { self.set_window_ffi(v) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::get_window_ffi(self : VkAndroidSurfaceCreateInfoKHR) -> UInt64 = "tycho_VkAndroidSurfaceCreateInfoKHR_get_window"
+pub fn VkAndroidSurfaceCreateInfoKHR::get_window(self : VkAndroidSurfaceCreateInfoKHR) -> UInt64 { self.get_window_ffi() }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::set_window_at_ffi(self : VkAndroidSurfaceCreateInfoKHR, i : Int32, v : UInt64) = "tycho_VkAndroidSurfaceCreateInfoKHR_set_window_at"
+pub fn VkAndroidSurfaceCreateInfoKHR::set_window_at(self : VkAndroidSurfaceCreateInfoKHR, i : Int32, v : UInt64) -> Unit { self.set_window_at_ffi(i, v) }
+extern "c" fn VkAndroidSurfaceCreateInfoKHR::get_window_at_ffi(self : VkAndroidSurfaceCreateInfoKHR, i : Int32) -> UInt64 = "tycho_VkAndroidSurfaceCreateInfoKHR_get_window_at"
+pub fn VkAndroidSurfaceCreateInfoKHR::get_window_at(self : VkAndroidSurfaceCreateInfoKHR, i : Int32) -> UInt64 { self.get_window_at_ffi(i) }
+
+///|
 extern "c" fn VkWaylandSurfaceCreateInfoKHR::new_ffi() -> VkWaylandSurfaceCreateInfoKHR = "tycho_VkWaylandSurfaceCreateInfoKHR_new"
 pub fn VkWaylandSurfaceCreateInfoKHR::new() -> VkWaylandSurfaceCreateInfoKHR { VkWaylandSurfaceCreateInfoKHR::new_ffi() }
 extern "c" fn VkWaylandSurfaceCreateInfoKHR::free_ffi(self : VkWaylandSurfaceCreateInfoKHR) = "tycho_VkWaylandSurfaceCreateInfoKHR_free"
@@ -21570,6 +21606,180 @@ extern "c" fn VkPhysicalDevicePCIBusInfoPropertiesEXT::get_pciFunction_at_ffi(se
 pub fn VkPhysicalDevicePCIBusInfoPropertiesEXT::get_pciFunction_at(self : VkPhysicalDevicePCIBusInfoPropertiesEXT, i : Int32) -> UInt32 { self.get_pciFunction_at_ffi(i) }
 
 ///|
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::new_ffi() -> VkAndroidHardwareBufferUsageANDROID = "tycho_VkAndroidHardwareBufferUsageANDROID_new"
+pub fn VkAndroidHardwareBufferUsageANDROID::new() -> VkAndroidHardwareBufferUsageANDROID { VkAndroidHardwareBufferUsageANDROID::new_ffi() }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::free_ffi(self : VkAndroidHardwareBufferUsageANDROID) = "tycho_VkAndroidHardwareBufferUsageANDROID_free"
+pub fn VkAndroidHardwareBufferUsageANDROID::free(self : VkAndroidHardwareBufferUsageANDROID) -> Unit { self.free_ffi() }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::array_ffi(n : Int32) -> VkAndroidHardwareBufferUsageANDROID = "tycho_VkAndroidHardwareBufferUsageANDROID_array"
+pub fn VkAndroidHardwareBufferUsageANDROID::array(n : Int32) -> VkAndroidHardwareBufferUsageANDROID { VkAndroidHardwareBufferUsageANDROID::array_ffi(n) }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::as_ptr_ffi(self : VkAndroidHardwareBufferUsageANDROID) -> UInt64 = "tycho_as_ptr"
+pub fn VkAndroidHardwareBufferUsageANDROID::as_ptr(self : VkAndroidHardwareBufferUsageANDROID) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::from_ptr_ffi(p : UInt64) -> VkAndroidHardwareBufferUsageANDROID = "tycho_from_ptr"
+pub fn VkAndroidHardwareBufferUsageANDROID::from_ptr(p : UInt64) -> VkAndroidHardwareBufferUsageANDROID { VkAndroidHardwareBufferUsageANDROID::from_ptr_ffi(p) }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::set_pNext_ffi(self : VkAndroidHardwareBufferUsageANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferUsageANDROID_set_pNext"
+pub fn VkAndroidHardwareBufferUsageANDROID::set_pNext(self : VkAndroidHardwareBufferUsageANDROID, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::get_pNext_ffi(self : VkAndroidHardwareBufferUsageANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferUsageANDROID_get_pNext"
+pub fn VkAndroidHardwareBufferUsageANDROID::get_pNext(self : VkAndroidHardwareBufferUsageANDROID) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::set_pNext_at_ffi(self : VkAndroidHardwareBufferUsageANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferUsageANDROID_set_pNext_at"
+pub fn VkAndroidHardwareBufferUsageANDROID::set_pNext_at(self : VkAndroidHardwareBufferUsageANDROID, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::get_pNext_at_ffi(self : VkAndroidHardwareBufferUsageANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferUsageANDROID_get_pNext_at"
+pub fn VkAndroidHardwareBufferUsageANDROID::get_pNext_at(self : VkAndroidHardwareBufferUsageANDROID, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::set_androidHardwareBufferUsage_ffi(self : VkAndroidHardwareBufferUsageANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferUsageANDROID_set_androidHardwareBufferUsage"
+pub fn VkAndroidHardwareBufferUsageANDROID::set_androidHardwareBufferUsage(self : VkAndroidHardwareBufferUsageANDROID, v : UInt64) -> Unit { self.set_androidHardwareBufferUsage_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::get_androidHardwareBufferUsage_ffi(self : VkAndroidHardwareBufferUsageANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferUsageANDROID_get_androidHardwareBufferUsage"
+pub fn VkAndroidHardwareBufferUsageANDROID::get_androidHardwareBufferUsage(self : VkAndroidHardwareBufferUsageANDROID) -> UInt64 { self.get_androidHardwareBufferUsage_ffi() }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::set_androidHardwareBufferUsage_at_ffi(self : VkAndroidHardwareBufferUsageANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferUsageANDROID_set_androidHardwareBufferUsage_at"
+pub fn VkAndroidHardwareBufferUsageANDROID::set_androidHardwareBufferUsage_at(self : VkAndroidHardwareBufferUsageANDROID, i : Int32, v : UInt64) -> Unit { self.set_androidHardwareBufferUsage_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferUsageANDROID::get_androidHardwareBufferUsage_at_ffi(self : VkAndroidHardwareBufferUsageANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferUsageANDROID_get_androidHardwareBufferUsage_at"
+pub fn VkAndroidHardwareBufferUsageANDROID::get_androidHardwareBufferUsage_at(self : VkAndroidHardwareBufferUsageANDROID, i : Int32) -> UInt64 { self.get_androidHardwareBufferUsage_at_ffi(i) }
+
+///|
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::new_ffi() -> VkAndroidHardwareBufferPropertiesANDROID = "tycho_VkAndroidHardwareBufferPropertiesANDROID_new"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::new() -> VkAndroidHardwareBufferPropertiesANDROID { VkAndroidHardwareBufferPropertiesANDROID::new_ffi() }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::free_ffi(self : VkAndroidHardwareBufferPropertiesANDROID) = "tycho_VkAndroidHardwareBufferPropertiesANDROID_free"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::free(self : VkAndroidHardwareBufferPropertiesANDROID) -> Unit { self.free_ffi() }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::array_ffi(n : Int32) -> VkAndroidHardwareBufferPropertiesANDROID = "tycho_VkAndroidHardwareBufferPropertiesANDROID_array"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::array(n : Int32) -> VkAndroidHardwareBufferPropertiesANDROID { VkAndroidHardwareBufferPropertiesANDROID::array_ffi(n) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::as_ptr_ffi(self : VkAndroidHardwareBufferPropertiesANDROID) -> UInt64 = "tycho_as_ptr"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::as_ptr(self : VkAndroidHardwareBufferPropertiesANDROID) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::from_ptr_ffi(p : UInt64) -> VkAndroidHardwareBufferPropertiesANDROID = "tycho_from_ptr"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::from_ptr(p : UInt64) -> VkAndroidHardwareBufferPropertiesANDROID { VkAndroidHardwareBufferPropertiesANDROID::from_ptr_ffi(p) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::set_pNext_ffi(self : VkAndroidHardwareBufferPropertiesANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferPropertiesANDROID_set_pNext"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_pNext(self : VkAndroidHardwareBufferPropertiesANDROID, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::get_pNext_ffi(self : VkAndroidHardwareBufferPropertiesANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferPropertiesANDROID_get_pNext"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_pNext(self : VkAndroidHardwareBufferPropertiesANDROID) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::set_pNext_at_ffi(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferPropertiesANDROID_set_pNext_at"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_pNext_at(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::get_pNext_at_ffi(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferPropertiesANDROID_get_pNext_at"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_pNext_at(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::set_allocationSize_ffi(self : VkAndroidHardwareBufferPropertiesANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferPropertiesANDROID_set_allocationSize"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_allocationSize(self : VkAndroidHardwareBufferPropertiesANDROID, v : UInt64) -> Unit { self.set_allocationSize_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::get_allocationSize_ffi(self : VkAndroidHardwareBufferPropertiesANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferPropertiesANDROID_get_allocationSize"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_allocationSize(self : VkAndroidHardwareBufferPropertiesANDROID) -> UInt64 { self.get_allocationSize_ffi() }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::set_allocationSize_at_ffi(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferPropertiesANDROID_set_allocationSize_at"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_allocationSize_at(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32, v : UInt64) -> Unit { self.set_allocationSize_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::get_allocationSize_at_ffi(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferPropertiesANDROID_get_allocationSize_at"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_allocationSize_at(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32) -> UInt64 { self.get_allocationSize_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::set_memoryTypeBits_ffi(self : VkAndroidHardwareBufferPropertiesANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferPropertiesANDROID_set_memoryTypeBits"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_memoryTypeBits(self : VkAndroidHardwareBufferPropertiesANDROID, v : UInt32) -> Unit { self.set_memoryTypeBits_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::get_memoryTypeBits_ffi(self : VkAndroidHardwareBufferPropertiesANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferPropertiesANDROID_get_memoryTypeBits"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_memoryTypeBits(self : VkAndroidHardwareBufferPropertiesANDROID) -> UInt32 { self.get_memoryTypeBits_ffi() }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::set_memoryTypeBits_at_ffi(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferPropertiesANDROID_set_memoryTypeBits_at"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_memoryTypeBits_at(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_memoryTypeBits_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferPropertiesANDROID::get_memoryTypeBits_at_ffi(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferPropertiesANDROID_get_memoryTypeBits_at"
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_memoryTypeBits_at(self : VkAndroidHardwareBufferPropertiesANDROID, i : Int32) -> UInt32 { self.get_memoryTypeBits_at_ffi(i) }
+
+///|
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::new_ffi() -> VkMemoryGetAndroidHardwareBufferInfoANDROID = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_new"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::new() -> VkMemoryGetAndroidHardwareBufferInfoANDROID { VkMemoryGetAndroidHardwareBufferInfoANDROID::new_ffi() }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::free_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID) = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_free"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::free(self : VkMemoryGetAndroidHardwareBufferInfoANDROID) -> Unit { self.free_ffi() }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::array_ffi(n : Int32) -> VkMemoryGetAndroidHardwareBufferInfoANDROID = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_array"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::array(n : Int32) -> VkMemoryGetAndroidHardwareBufferInfoANDROID { VkMemoryGetAndroidHardwareBufferInfoANDROID::array_ffi(n) }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::as_ptr_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID) -> UInt64 = "tycho_as_ptr"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::as_ptr(self : VkMemoryGetAndroidHardwareBufferInfoANDROID) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::from_ptr_ffi(p : UInt64) -> VkMemoryGetAndroidHardwareBufferInfoANDROID = "tycho_from_ptr"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::from_ptr(p : UInt64) -> VkMemoryGetAndroidHardwareBufferInfoANDROID { VkMemoryGetAndroidHardwareBufferInfoANDROID::from_ptr_ffi(p) }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_pNext_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, v : UInt64) = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_set_pNext"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_pNext(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_pNext_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID) -> UInt64 = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_get_pNext"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_pNext(self : VkMemoryGetAndroidHardwareBufferInfoANDROID) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_pNext_at_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, i : Int32, v : UInt64) = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_set_pNext_at"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_pNext_at(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_pNext_at_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, i : Int32) -> UInt64 = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_get_pNext_at"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_pNext_at(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_memory_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, v : VkDeviceMemory) = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_set_memory"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_memory(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, v : VkDeviceMemory) -> Unit { self.set_memory_ffi(v) }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_memory_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID) -> VkDeviceMemory = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_get_memory"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_memory(self : VkMemoryGetAndroidHardwareBufferInfoANDROID) -> VkDeviceMemory { self.get_memory_ffi() }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_memory_at_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, i : Int32, v : VkDeviceMemory) = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_set_memory_at"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_memory_at(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, i : Int32, v : VkDeviceMemory) -> Unit { self.set_memory_at_ffi(i, v) }
+extern "c" fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_memory_at_ffi(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, i : Int32) -> VkDeviceMemory = "tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_get_memory_at"
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_memory_at(self : VkMemoryGetAndroidHardwareBufferInfoANDROID, i : Int32) -> VkDeviceMemory { self.get_memory_at_ffi(i) }
+
+///|
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::new_ffi() -> VkAndroidHardwareBufferFormatPropertiesANDROID = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_new"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::new() -> VkAndroidHardwareBufferFormatPropertiesANDROID { VkAndroidHardwareBufferFormatPropertiesANDROID::new_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::free_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_free"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::free(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> Unit { self.free_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::array_ffi(n : Int32) -> VkAndroidHardwareBufferFormatPropertiesANDROID = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_array"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::array(n : Int32) -> VkAndroidHardwareBufferFormatPropertiesANDROID { VkAndroidHardwareBufferFormatPropertiesANDROID::array_ffi(n) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::as_ptr_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt64 = "tycho_as_ptr"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::as_ptr(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::from_ptr_ffi(p : UInt64) -> VkAndroidHardwareBufferFormatPropertiesANDROID = "tycho_from_ptr"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::from_ptr(p : UInt64) -> VkAndroidHardwareBufferFormatPropertiesANDROID { VkAndroidHardwareBufferFormatPropertiesANDROID::from_ptr_ffi(p) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_pNext_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_pNext"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_pNext(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_pNext_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_pNext"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_pNext(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_pNext_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_pNext_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_pNext_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_pNext_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_pNext_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_pNext_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_format_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_format"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_format(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) -> Unit { self.set_format_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_format_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_format"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_format(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 { self.get_format_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_format_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_format_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_format_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_format_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_format_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_format_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_format_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 { self.get_format_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_externalFormat_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_externalFormat"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_externalFormat(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt64) -> Unit { self.set_externalFormat_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_externalFormat_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_externalFormat"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_externalFormat(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt64 { self.get_externalFormat_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_externalFormat_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_externalFormat_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_externalFormat_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt64) -> Unit { self.set_externalFormat_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_externalFormat_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_externalFormat_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_externalFormat_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt64 { self.get_externalFormat_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_formatFeatures_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_formatFeatures"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_formatFeatures(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) -> Unit { self.set_formatFeatures_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_formatFeatures_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_formatFeatures"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_formatFeatures(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 { self.get_formatFeatures_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_formatFeatures_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_formatFeatures_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_formatFeatures_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_formatFeatures_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_formatFeatures_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_formatFeatures_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_formatFeatures_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 { self.get_formatFeatures_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_samplerYcbcrConversionComponents_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, src : VkComponentMapping) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_samplerYcbcrConversionComponents"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_samplerYcbcrConversionComponents(self : VkAndroidHardwareBufferFormatPropertiesANDROID, src : VkComponentMapping) -> Unit { self.set_samplerYcbcrConversionComponents_ffi(src) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_samplerYcbcrConversionComponents_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, src : VkComponentMapping) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_samplerYcbcrConversionComponents_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_samplerYcbcrConversionComponents_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, src : VkComponentMapping) -> Unit { self.set_samplerYcbcrConversionComponents_at_ffi(i, src) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_samplerYcbcrConversionComponents_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> VkComponentMapping = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_samplerYcbcrConversionComponents"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_samplerYcbcrConversionComponents(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> VkComponentMapping { self.get_samplerYcbcrConversionComponents_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrModel_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYcbcrModel"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrModel(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) -> Unit { self.set_suggestedYcbcrModel_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrModel_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYcbcrModel"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrModel(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 { self.get_suggestedYcbcrModel_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrModel_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYcbcrModel_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrModel_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_suggestedYcbcrModel_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrModel_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYcbcrModel_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrModel_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 { self.get_suggestedYcbcrModel_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrRange_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYcbcrRange"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrRange(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) -> Unit { self.set_suggestedYcbcrRange_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrRange_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYcbcrRange"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrRange(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 { self.get_suggestedYcbcrRange_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrRange_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYcbcrRange_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrRange_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_suggestedYcbcrRange_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrRange_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYcbcrRange_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrRange_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 { self.get_suggestedYcbcrRange_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedXChromaOffset_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedXChromaOffset"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedXChromaOffset(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) -> Unit { self.set_suggestedXChromaOffset_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedXChromaOffset_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedXChromaOffset"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedXChromaOffset(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 { self.get_suggestedXChromaOffset_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedXChromaOffset_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedXChromaOffset_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedXChromaOffset_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_suggestedXChromaOffset_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedXChromaOffset_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedXChromaOffset_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedXChromaOffset_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 { self.get_suggestedXChromaOffset_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYChromaOffset_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYChromaOffset"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYChromaOffset(self : VkAndroidHardwareBufferFormatPropertiesANDROID, v : UInt32) -> Unit { self.set_suggestedYChromaOffset_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYChromaOffset_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYChromaOffset"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYChromaOffset(self : VkAndroidHardwareBufferFormatPropertiesANDROID) -> UInt32 { self.get_suggestedYChromaOffset_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYChromaOffset_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYChromaOffset_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYChromaOffset_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_suggestedYChromaOffset_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYChromaOffset_at_ffi(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYChromaOffset_at"
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYChromaOffset_at(self : VkAndroidHardwareBufferFormatPropertiesANDROID, i : Int32) -> UInt32 { self.get_suggestedYChromaOffset_at_ffi(i) }
+
+///|
 extern "c" fn VkCommandBufferInheritanceConditionalRenderingInfoEXT::new_ffi() -> VkCommandBufferInheritanceConditionalRenderingInfoEXT = "tycho_VkCommandBufferInheritanceConditionalRenderingInfoEXT_new"
 pub fn VkCommandBufferInheritanceConditionalRenderingInfoEXT::new() -> VkCommandBufferInheritanceConditionalRenderingInfoEXT { VkCommandBufferInheritanceConditionalRenderingInfoEXT::new_ffi() }
 extern "c" fn VkCommandBufferInheritanceConditionalRenderingInfoEXT::free_ffi(self : VkCommandBufferInheritanceConditionalRenderingInfoEXT) = "tycho_VkCommandBufferInheritanceConditionalRenderingInfoEXT_free"
@@ -21596,6 +21806,34 @@ extern "c" fn VkCommandBufferInheritanceConditionalRenderingInfoEXT::set_conditi
 pub fn VkCommandBufferInheritanceConditionalRenderingInfoEXT::set_conditionalRenderingEnable_at(self : VkCommandBufferInheritanceConditionalRenderingInfoEXT, i : Int32, v : UInt32) -> Unit { self.set_conditionalRenderingEnable_at_ffi(i, v) }
 extern "c" fn VkCommandBufferInheritanceConditionalRenderingInfoEXT::get_conditionalRenderingEnable_at_ffi(self : VkCommandBufferInheritanceConditionalRenderingInfoEXT, i : Int32) -> UInt32 = "tycho_VkCommandBufferInheritanceConditionalRenderingInfoEXT_get_conditionalRenderingEnable_at"
 pub fn VkCommandBufferInheritanceConditionalRenderingInfoEXT::get_conditionalRenderingEnable_at(self : VkCommandBufferInheritanceConditionalRenderingInfoEXT, i : Int32) -> UInt32 { self.get_conditionalRenderingEnable_at_ffi(i) }
+
+///|
+extern "c" fn VkExternalFormatANDROID::new_ffi() -> VkExternalFormatANDROID = "tycho_VkExternalFormatANDROID_new"
+pub fn VkExternalFormatANDROID::new() -> VkExternalFormatANDROID { VkExternalFormatANDROID::new_ffi() }
+extern "c" fn VkExternalFormatANDROID::free_ffi(self : VkExternalFormatANDROID) = "tycho_VkExternalFormatANDROID_free"
+pub fn VkExternalFormatANDROID::free(self : VkExternalFormatANDROID) -> Unit { self.free_ffi() }
+extern "c" fn VkExternalFormatANDROID::array_ffi(n : Int32) -> VkExternalFormatANDROID = "tycho_VkExternalFormatANDROID_array"
+pub fn VkExternalFormatANDROID::array(n : Int32) -> VkExternalFormatANDROID { VkExternalFormatANDROID::array_ffi(n) }
+extern "c" fn VkExternalFormatANDROID::as_ptr_ffi(self : VkExternalFormatANDROID) -> UInt64 = "tycho_as_ptr"
+pub fn VkExternalFormatANDROID::as_ptr(self : VkExternalFormatANDROID) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkExternalFormatANDROID::from_ptr_ffi(p : UInt64) -> VkExternalFormatANDROID = "tycho_from_ptr"
+pub fn VkExternalFormatANDROID::from_ptr(p : UInt64) -> VkExternalFormatANDROID { VkExternalFormatANDROID::from_ptr_ffi(p) }
+extern "c" fn VkExternalFormatANDROID::set_pNext_ffi(self : VkExternalFormatANDROID, v : UInt64) = "tycho_VkExternalFormatANDROID_set_pNext"
+pub fn VkExternalFormatANDROID::set_pNext(self : VkExternalFormatANDROID, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkExternalFormatANDROID::get_pNext_ffi(self : VkExternalFormatANDROID) -> UInt64 = "tycho_VkExternalFormatANDROID_get_pNext"
+pub fn VkExternalFormatANDROID::get_pNext(self : VkExternalFormatANDROID) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkExternalFormatANDROID::set_pNext_at_ffi(self : VkExternalFormatANDROID, i : Int32, v : UInt64) = "tycho_VkExternalFormatANDROID_set_pNext_at"
+pub fn VkExternalFormatANDROID::set_pNext_at(self : VkExternalFormatANDROID, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkExternalFormatANDROID::get_pNext_at_ffi(self : VkExternalFormatANDROID, i : Int32) -> UInt64 = "tycho_VkExternalFormatANDROID_get_pNext_at"
+pub fn VkExternalFormatANDROID::get_pNext_at(self : VkExternalFormatANDROID, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkExternalFormatANDROID::set_externalFormat_ffi(self : VkExternalFormatANDROID, v : UInt64) = "tycho_VkExternalFormatANDROID_set_externalFormat"
+pub fn VkExternalFormatANDROID::set_externalFormat(self : VkExternalFormatANDROID, v : UInt64) -> Unit { self.set_externalFormat_ffi(v) }
+extern "c" fn VkExternalFormatANDROID::get_externalFormat_ffi(self : VkExternalFormatANDROID) -> UInt64 = "tycho_VkExternalFormatANDROID_get_externalFormat"
+pub fn VkExternalFormatANDROID::get_externalFormat(self : VkExternalFormatANDROID) -> UInt64 { self.get_externalFormat_ffi() }
+extern "c" fn VkExternalFormatANDROID::set_externalFormat_at_ffi(self : VkExternalFormatANDROID, i : Int32, v : UInt64) = "tycho_VkExternalFormatANDROID_set_externalFormat_at"
+pub fn VkExternalFormatANDROID::set_externalFormat_at(self : VkExternalFormatANDROID, i : Int32, v : UInt64) -> Unit { self.set_externalFormat_at_ffi(i, v) }
+extern "c" fn VkExternalFormatANDROID::get_externalFormat_at_ffi(self : VkExternalFormatANDROID, i : Int32) -> UInt64 = "tycho_VkExternalFormatANDROID_get_externalFormat_at"
+pub fn VkExternalFormatANDROID::get_externalFormat_at(self : VkExternalFormatANDROID, i : Int32) -> UInt64 { self.get_externalFormat_at_ffi(i) }
 
 ///|
 extern "c" fn VkPhysicalDevice8BitStorageFeatures::new_ffi() -> VkPhysicalDevice8BitStorageFeatures = "tycho_VkPhysicalDevice8BitStorageFeatures_new"
@@ -44290,6 +44528,88 @@ extern "c" fn VkDrmFormatModifierProperties2EXT::get_drmFormatModifierTilingFeat
 pub fn VkDrmFormatModifierProperties2EXT::get_drmFormatModifierTilingFeatures_at(self : VkDrmFormatModifierProperties2EXT, i : Int32) -> UInt64 { self.get_drmFormatModifierTilingFeatures_at_ffi(i) }
 
 ///|
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::new_ffi() -> VkAndroidHardwareBufferFormatProperties2ANDROID = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_new"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::new() -> VkAndroidHardwareBufferFormatProperties2ANDROID { VkAndroidHardwareBufferFormatProperties2ANDROID::new_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::free_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_free"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::free(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> Unit { self.free_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::array_ffi(n : Int32) -> VkAndroidHardwareBufferFormatProperties2ANDROID = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_array"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::array(n : Int32) -> VkAndroidHardwareBufferFormatProperties2ANDROID { VkAndroidHardwareBufferFormatProperties2ANDROID::array_ffi(n) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::as_ptr_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt64 = "tycho_as_ptr"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::as_ptr(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::from_ptr_ffi(p : UInt64) -> VkAndroidHardwareBufferFormatProperties2ANDROID = "tycho_from_ptr"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::from_ptr(p : UInt64) -> VkAndroidHardwareBufferFormatProperties2ANDROID { VkAndroidHardwareBufferFormatProperties2ANDROID::from_ptr_ffi(p) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_pNext_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_pNext"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_pNext(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_pNext_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_pNext"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_pNext(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_pNext_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_pNext_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_pNext_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_pNext_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_pNext_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_pNext_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_format_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_format"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_format(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) -> Unit { self.set_format_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_format_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_format"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_format(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 { self.get_format_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_format_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_format_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_format_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) -> Unit { self.set_format_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_format_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_format_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_format_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 { self.get_format_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_externalFormat_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_externalFormat"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_externalFormat(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt64) -> Unit { self.set_externalFormat_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_externalFormat_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_externalFormat"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_externalFormat(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt64 { self.get_externalFormat_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_externalFormat_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_externalFormat_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_externalFormat_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt64) -> Unit { self.set_externalFormat_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_externalFormat_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_externalFormat_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_externalFormat_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt64 { self.get_externalFormat_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_formatFeatures_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_formatFeatures"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_formatFeatures(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt64) -> Unit { self.set_formatFeatures_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_formatFeatures_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_formatFeatures"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_formatFeatures(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt64 { self.get_formatFeatures_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_formatFeatures_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_formatFeatures_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_formatFeatures_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt64) -> Unit { self.set_formatFeatures_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_formatFeatures_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_formatFeatures_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_formatFeatures_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt64 { self.get_formatFeatures_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_samplerYcbcrConversionComponents_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, src : VkComponentMapping) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_samplerYcbcrConversionComponents"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_samplerYcbcrConversionComponents(self : VkAndroidHardwareBufferFormatProperties2ANDROID, src : VkComponentMapping) -> Unit { self.set_samplerYcbcrConversionComponents_ffi(src) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_samplerYcbcrConversionComponents_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, src : VkComponentMapping) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_samplerYcbcrConversionComponents_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_samplerYcbcrConversionComponents_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, src : VkComponentMapping) -> Unit { self.set_samplerYcbcrConversionComponents_at_ffi(i, src) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_samplerYcbcrConversionComponents_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> VkComponentMapping = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_samplerYcbcrConversionComponents"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_samplerYcbcrConversionComponents(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> VkComponentMapping { self.get_samplerYcbcrConversionComponents_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrModel_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYcbcrModel"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrModel(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) -> Unit { self.set_suggestedYcbcrModel_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrModel_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYcbcrModel"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrModel(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 { self.get_suggestedYcbcrModel_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrModel_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYcbcrModel_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrModel_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) -> Unit { self.set_suggestedYcbcrModel_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrModel_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYcbcrModel_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrModel_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 { self.get_suggestedYcbcrModel_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrRange_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYcbcrRange"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrRange(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) -> Unit { self.set_suggestedYcbcrRange_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrRange_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYcbcrRange"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrRange(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 { self.get_suggestedYcbcrRange_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrRange_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYcbcrRange_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrRange_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) -> Unit { self.set_suggestedYcbcrRange_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrRange_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYcbcrRange_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrRange_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 { self.get_suggestedYcbcrRange_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedXChromaOffset_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedXChromaOffset"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedXChromaOffset(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) -> Unit { self.set_suggestedXChromaOffset_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedXChromaOffset_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedXChromaOffset"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedXChromaOffset(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 { self.get_suggestedXChromaOffset_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedXChromaOffset_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedXChromaOffset_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedXChromaOffset_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) -> Unit { self.set_suggestedXChromaOffset_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedXChromaOffset_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedXChromaOffset_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedXChromaOffset_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 { self.get_suggestedXChromaOffset_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYChromaOffset_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYChromaOffset"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYChromaOffset(self : VkAndroidHardwareBufferFormatProperties2ANDROID, v : UInt32) -> Unit { self.set_suggestedYChromaOffset_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYChromaOffset_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYChromaOffset"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYChromaOffset(self : VkAndroidHardwareBufferFormatProperties2ANDROID) -> UInt32 { self.get_suggestedYChromaOffset_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYChromaOffset_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYChromaOffset_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYChromaOffset_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32, v : UInt32) -> Unit { self.set_suggestedYChromaOffset_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYChromaOffset_at_ffi(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYChromaOffset_at"
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYChromaOffset_at(self : VkAndroidHardwareBufferFormatProperties2ANDROID, i : Int32) -> UInt32 { self.get_suggestedYChromaOffset_at_ffi(i) }
+
+///|
 extern "c" fn VkPipelineRenderingCreateInfo::new_ffi() -> VkPipelineRenderingCreateInfo = "tycho_VkPipelineRenderingCreateInfo_new"
 pub fn VkPipelineRenderingCreateInfo::new() -> VkPipelineRenderingCreateInfo { VkPipelineRenderingCreateInfo::new_ffi() }
 extern "c" fn VkPipelineRenderingCreateInfo::free_ffi(self : VkPipelineRenderingCreateInfo) = "tycho_VkPipelineRenderingCreateInfo_free"
@@ -52576,6 +52896,106 @@ extern "c" fn VkPhysicalDevicePerStageDescriptorSetFeaturesNV::set_dynamicPipeli
 pub fn VkPhysicalDevicePerStageDescriptorSetFeaturesNV::set_dynamicPipelineLayout_at(self : VkPhysicalDevicePerStageDescriptorSetFeaturesNV, i : Int32, v : UInt32) -> Unit { self.set_dynamicPipelineLayout_at_ffi(i, v) }
 extern "c" fn VkPhysicalDevicePerStageDescriptorSetFeaturesNV::get_dynamicPipelineLayout_at_ffi(self : VkPhysicalDevicePerStageDescriptorSetFeaturesNV, i : Int32) -> UInt32 = "tycho_VkPhysicalDevicePerStageDescriptorSetFeaturesNV_get_dynamicPipelineLayout_at"
 pub fn VkPhysicalDevicePerStageDescriptorSetFeaturesNV::get_dynamicPipelineLayout_at(self : VkPhysicalDevicePerStageDescriptorSetFeaturesNV, i : Int32) -> UInt32 { self.get_dynamicPipelineLayout_at_ffi(i) }
+
+///|
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::new_ffi() -> VkPhysicalDeviceExternalFormatResolveFeaturesANDROID = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_new"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::new() -> VkPhysicalDeviceExternalFormatResolveFeaturesANDROID { VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::new_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::free_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID) = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_free"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::free(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID) -> Unit { self.free_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::array_ffi(n : Int32) -> VkPhysicalDeviceExternalFormatResolveFeaturesANDROID = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_array"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::array(n : Int32) -> VkPhysicalDeviceExternalFormatResolveFeaturesANDROID { VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::array_ffi(n) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::as_ptr_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID) -> UInt64 = "tycho_as_ptr"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::as_ptr(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::from_ptr_ffi(p : UInt64) -> VkPhysicalDeviceExternalFormatResolveFeaturesANDROID = "tycho_from_ptr"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::from_ptr(p : UInt64) -> VkPhysicalDeviceExternalFormatResolveFeaturesANDROID { VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::from_ptr_ffi(p) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_pNext_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, v : UInt64) = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_set_pNext"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_pNext(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_pNext_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID) -> UInt64 = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_get_pNext"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_pNext(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_pNext_at_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, i : Int32, v : UInt64) = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_set_pNext_at"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_pNext_at(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_pNext_at_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, i : Int32) -> UInt64 = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_get_pNext_at"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_pNext_at(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_externalFormatResolve_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, v : UInt32) = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_set_externalFormatResolve"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_externalFormatResolve(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, v : UInt32) -> Unit { self.set_externalFormatResolve_ffi(v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_externalFormatResolve_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID) -> UInt32 = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_get_externalFormatResolve"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_externalFormatResolve(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID) -> UInt32 { self.get_externalFormatResolve_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_externalFormatResolve_at_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, i : Int32, v : UInt32) = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_set_externalFormatResolve_at"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_externalFormatResolve_at(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, i : Int32, v : UInt32) -> Unit { self.set_externalFormatResolve_at_ffi(i, v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_externalFormatResolve_at_ffi(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, i : Int32) -> UInt32 = "tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_get_externalFormatResolve_at"
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_externalFormatResolve_at(self : VkPhysicalDeviceExternalFormatResolveFeaturesANDROID, i : Int32) -> UInt32 { self.get_externalFormatResolve_at_ffi(i) }
+
+///|
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::new_ffi() -> VkPhysicalDeviceExternalFormatResolvePropertiesANDROID = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_new"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::new() -> VkPhysicalDeviceExternalFormatResolvePropertiesANDROID { VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::new_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::free_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_free"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::free(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> Unit { self.free_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::array_ffi(n : Int32) -> VkPhysicalDeviceExternalFormatResolvePropertiesANDROID = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_array"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::array(n : Int32) -> VkPhysicalDeviceExternalFormatResolvePropertiesANDROID { VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::array_ffi(n) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::as_ptr_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt64 = "tycho_as_ptr"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::as_ptr(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::from_ptr_ffi(p : UInt64) -> VkPhysicalDeviceExternalFormatResolvePropertiesANDROID = "tycho_from_ptr"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::from_ptr(p : UInt64) -> VkPhysicalDeviceExternalFormatResolvePropertiesANDROID { VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::from_ptr_ffi(p) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_pNext_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, v : UInt64) = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_pNext"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_pNext(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_pNext_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt64 = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_pNext"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_pNext(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_pNext_at_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32, v : UInt64) = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_pNext_at"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_pNext_at(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_pNext_at_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32) -> UInt64 = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_pNext_at"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_pNext_at(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_nullColorAttachmentWithExternalFormatResolve_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, v : UInt32) = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_nullColorAttachmentWithExternalFormatResolve"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_nullColorAttachmentWithExternalFormatResolve(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, v : UInt32) -> Unit { self.set_nullColorAttachmentWithExternalFormatResolve_ffi(v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_nullColorAttachmentWithExternalFormatResolve_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt32 = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_nullColorAttachmentWithExternalFormatResolve"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_nullColorAttachmentWithExternalFormatResolve(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt32 { self.get_nullColorAttachmentWithExternalFormatResolve_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_nullColorAttachmentWithExternalFormatResolve_at_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_nullColorAttachmentWithExternalFormatResolve_at"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_nullColorAttachmentWithExternalFormatResolve_at(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_nullColorAttachmentWithExternalFormatResolve_at_ffi(i, v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_nullColorAttachmentWithExternalFormatResolve_at_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_nullColorAttachmentWithExternalFormatResolve_at"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_nullColorAttachmentWithExternalFormatResolve_at(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32) -> UInt32 { self.get_nullColorAttachmentWithExternalFormatResolve_at_ffi(i) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetX_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, v : UInt32) = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_externalFormatResolveChromaOffsetX"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetX(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, v : UInt32) -> Unit { self.set_externalFormatResolveChromaOffsetX_ffi(v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetX_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt32 = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_externalFormatResolveChromaOffsetX"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetX(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt32 { self.get_externalFormatResolveChromaOffsetX_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetX_at_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_externalFormatResolveChromaOffsetX_at"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetX_at(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_externalFormatResolveChromaOffsetX_at_ffi(i, v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetX_at_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_externalFormatResolveChromaOffsetX_at"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetX_at(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32) -> UInt32 { self.get_externalFormatResolveChromaOffsetX_at_ffi(i) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetY_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, v : UInt32) = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_externalFormatResolveChromaOffsetY"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetY(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, v : UInt32) -> Unit { self.set_externalFormatResolveChromaOffsetY_ffi(v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetY_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt32 = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_externalFormatResolveChromaOffsetY"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetY(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID) -> UInt32 { self.get_externalFormatResolveChromaOffsetY_ffi() }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetY_at_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_externalFormatResolveChromaOffsetY_at"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetY_at(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_externalFormatResolveChromaOffsetY_at_ffi(i, v) }
+extern "c" fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetY_at_ffi(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_externalFormatResolveChromaOffsetY_at"
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetY_at(self : VkPhysicalDeviceExternalFormatResolvePropertiesANDROID, i : Int32) -> UInt32 { self.get_externalFormatResolveChromaOffsetY_at_ffi(i) }
+
+///|
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::new_ffi() -> VkAndroidHardwareBufferFormatResolvePropertiesANDROID = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_new"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::new() -> VkAndroidHardwareBufferFormatResolvePropertiesANDROID { VkAndroidHardwareBufferFormatResolvePropertiesANDROID::new_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::free_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID) = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_free"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::free(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID) -> Unit { self.free_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::array_ffi(n : Int32) -> VkAndroidHardwareBufferFormatResolvePropertiesANDROID = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_array"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::array(n : Int32) -> VkAndroidHardwareBufferFormatResolvePropertiesANDROID { VkAndroidHardwareBufferFormatResolvePropertiesANDROID::array_ffi(n) }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::as_ptr_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID) -> UInt64 = "tycho_as_ptr"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::as_ptr(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID) -> UInt64 { self.as_ptr_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::from_ptr_ffi(p : UInt64) -> VkAndroidHardwareBufferFormatResolvePropertiesANDROID = "tycho_from_ptr"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::from_ptr(p : UInt64) -> VkAndroidHardwareBufferFormatResolvePropertiesANDROID { VkAndroidHardwareBufferFormatResolvePropertiesANDROID::from_ptr_ffi(p) }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_pNext_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_set_pNext"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_pNext(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, v : UInt64) -> Unit { self.set_pNext_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_pNext_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_get_pNext"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_pNext(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID) -> UInt64 { self.get_pNext_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_pNext_at_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, i : Int32, v : UInt64) = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_set_pNext_at"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_pNext_at(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, i : Int32, v : UInt64) -> Unit { self.set_pNext_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_pNext_at_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, i : Int32) -> UInt64 = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_get_pNext_at"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_pNext_at(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, i : Int32) -> UInt64 { self.get_pNext_at_ffi(i) }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_colorAttachmentFormat_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_set_colorAttachmentFormat"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_colorAttachmentFormat(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, v : UInt32) -> Unit { self.set_colorAttachmentFormat_ffi(v) }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_colorAttachmentFormat_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_get_colorAttachmentFormat"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_colorAttachmentFormat(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID) -> UInt32 { self.get_colorAttachmentFormat_ffi() }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_colorAttachmentFormat_at_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, i : Int32, v : UInt32) = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_set_colorAttachmentFormat_at"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_colorAttachmentFormat_at(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, i : Int32, v : UInt32) -> Unit { self.set_colorAttachmentFormat_at_ffi(i, v) }
+extern "c" fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_colorAttachmentFormat_at_ffi(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, i : Int32) -> UInt32 = "tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_get_colorAttachmentFormat_at"
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_colorAttachmentFormat_at(self : VkAndroidHardwareBufferFormatResolvePropertiesANDROID, i : Int32) -> UInt32 { self.get_colorAttachmentFormat_at_ffi(i) }
 
 ///|
 extern "c" fn VkLatencySleepModeInfoNV::new_ffi() -> VkLatencySleepModeInfoNV = "tycho_VkLatencySleepModeInfoNV_new"

@@ -12964,27 +12964,167 @@ pub fn VkAmigoProfilingSubmitInfoSEC::set_swapBufferTimestamp_at(Self, Int32, UI
 
 #external
 pub type VkAndroidHardwareBufferFormatProperties2ANDROID
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::array(Int32) -> Self
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::as_ptr(Self) -> UInt64
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::free(Self) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::from_ptr(UInt64) -> Self
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_externalFormat(Self) -> UInt64
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_externalFormat_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_format(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_formatFeatures(Self) -> UInt64
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_formatFeatures_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_format_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_pNext(Self) -> UInt64
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_samplerYcbcrConversionComponents(Self) -> VkComponentMapping
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedXChromaOffset(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedXChromaOffset_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYChromaOffset(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYChromaOffset_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrModel(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrModel_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrRange(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::get_suggestedYcbcrRange_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::new() -> Self
 pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::null() -> Self
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_externalFormat(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_externalFormat_at(Self, Int32, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_format(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_formatFeatures(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_formatFeatures_at(Self, Int32, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_format_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_pNext(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_pNext_at(Self, Int32, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_samplerYcbcrConversionComponents(Self, VkComponentMapping) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_samplerYcbcrConversionComponents_at(Self, Int32, VkComponentMapping) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedXChromaOffset(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedXChromaOffset_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYChromaOffset(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYChromaOffset_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrModel(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrModel_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrRange(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatProperties2ANDROID::set_suggestedYcbcrRange_at(Self, Int32, UInt32) -> Unit
 
 #external
 pub type VkAndroidHardwareBufferFormatPropertiesANDROID
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::array(Int32) -> Self
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::as_ptr(Self) -> UInt64
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::free(Self) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::from_ptr(UInt64) -> Self
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_externalFormat(Self) -> UInt64
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_externalFormat_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_format(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_formatFeatures(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_formatFeatures_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_format_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_pNext(Self) -> UInt64
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_samplerYcbcrConversionComponents(Self) -> VkComponentMapping
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedXChromaOffset(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedXChromaOffset_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYChromaOffset(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYChromaOffset_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrModel(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrModel_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrRange(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::get_suggestedYcbcrRange_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::new() -> Self
 pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::null() -> Self
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_externalFormat(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_externalFormat_at(Self, Int32, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_format(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_formatFeatures(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_formatFeatures_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_format_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_pNext(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_pNext_at(Self, Int32, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_samplerYcbcrConversionComponents(Self, VkComponentMapping) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_samplerYcbcrConversionComponents_at(Self, Int32, VkComponentMapping) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedXChromaOffset(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedXChromaOffset_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYChromaOffset(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYChromaOffset_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrModel(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrModel_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrRange(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatPropertiesANDROID::set_suggestedYcbcrRange_at(Self, Int32, UInt32) -> Unit
 
 #external
 pub type VkAndroidHardwareBufferFormatResolvePropertiesANDROID
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::array(Int32) -> Self
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::as_ptr(Self) -> UInt64
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::free(Self) -> Unit
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::from_ptr(UInt64) -> Self
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_colorAttachmentFormat(Self) -> UInt32
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_colorAttachmentFormat_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_pNext(Self) -> UInt64
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::new() -> Self
 pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::null() -> Self
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_colorAttachmentFormat(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_colorAttachmentFormat_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_pNext(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferFormatResolvePropertiesANDROID::set_pNext_at(Self, Int32, UInt64) -> Unit
 
 #external
 pub type VkAndroidHardwareBufferPropertiesANDROID
+pub fn VkAndroidHardwareBufferPropertiesANDROID::array(Int32) -> Self
+pub fn VkAndroidHardwareBufferPropertiesANDROID::as_ptr(Self) -> UInt64
+pub fn VkAndroidHardwareBufferPropertiesANDROID::free(Self) -> Unit
+pub fn VkAndroidHardwareBufferPropertiesANDROID::from_ptr(UInt64) -> Self
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_allocationSize(Self) -> UInt64
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_allocationSize_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_memoryTypeBits(Self) -> UInt32
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_memoryTypeBits_at(Self, Int32) -> UInt32
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_pNext(Self) -> UInt64
+pub fn VkAndroidHardwareBufferPropertiesANDROID::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferPropertiesANDROID::new() -> Self
 pub fn VkAndroidHardwareBufferPropertiesANDROID::null() -> Self
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_allocationSize(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_allocationSize_at(Self, Int32, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_memoryTypeBits(Self, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_memoryTypeBits_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_pNext(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferPropertiesANDROID::set_pNext_at(Self, Int32, UInt64) -> Unit
 
 #external
 pub type VkAndroidHardwareBufferUsageANDROID
+pub fn VkAndroidHardwareBufferUsageANDROID::array(Int32) -> Self
+pub fn VkAndroidHardwareBufferUsageANDROID::as_ptr(Self) -> UInt64
+pub fn VkAndroidHardwareBufferUsageANDROID::free(Self) -> Unit
+pub fn VkAndroidHardwareBufferUsageANDROID::from_ptr(UInt64) -> Self
+pub fn VkAndroidHardwareBufferUsageANDROID::get_androidHardwareBufferUsage(Self) -> UInt64
+pub fn VkAndroidHardwareBufferUsageANDROID::get_androidHardwareBufferUsage_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferUsageANDROID::get_pNext(Self) -> UInt64
+pub fn VkAndroidHardwareBufferUsageANDROID::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkAndroidHardwareBufferUsageANDROID::new() -> Self
 pub fn VkAndroidHardwareBufferUsageANDROID::null() -> Self
+pub fn VkAndroidHardwareBufferUsageANDROID::set_androidHardwareBufferUsage(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferUsageANDROID::set_androidHardwareBufferUsage_at(Self, Int32, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferUsageANDROID::set_pNext(Self, UInt64) -> Unit
+pub fn VkAndroidHardwareBufferUsageANDROID::set_pNext_at(Self, Int32, UInt64) -> Unit
 
 #external
 pub type VkAndroidSurfaceCreateInfoKHR
+pub fn VkAndroidSurfaceCreateInfoKHR::array(Int32) -> Self
+pub fn VkAndroidSurfaceCreateInfoKHR::as_ptr(Self) -> UInt64
+pub fn VkAndroidSurfaceCreateInfoKHR::free(Self) -> Unit
+pub fn VkAndroidSurfaceCreateInfoKHR::from_ptr(UInt64) -> Self
+pub fn VkAndroidSurfaceCreateInfoKHR::get_flags(Self) -> UInt32
+pub fn VkAndroidSurfaceCreateInfoKHR::get_flags_at(Self, Int32) -> UInt32
+pub fn VkAndroidSurfaceCreateInfoKHR::get_pNext(Self) -> UInt64
+pub fn VkAndroidSurfaceCreateInfoKHR::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkAndroidSurfaceCreateInfoKHR::get_window(Self) -> UInt64
+pub fn VkAndroidSurfaceCreateInfoKHR::get_window_at(Self, Int32) -> UInt64
+pub fn VkAndroidSurfaceCreateInfoKHR::new() -> Self
 pub fn VkAndroidSurfaceCreateInfoKHR::null() -> Self
+pub fn VkAndroidSurfaceCreateInfoKHR::set_flags(Self, UInt32) -> Unit
+pub fn VkAndroidSurfaceCreateInfoKHR::set_flags_at(Self, Int32, UInt32) -> Unit
+pub fn VkAndroidSurfaceCreateInfoKHR::set_pNext(Self, UInt64) -> Unit
+pub fn VkAndroidSurfaceCreateInfoKHR::set_pNext_at(Self, Int32, UInt64) -> Unit
+pub fn VkAndroidSurfaceCreateInfoKHR::set_window(Self, UInt64) -> Unit
+pub fn VkAndroidSurfaceCreateInfoKHR::set_window_at(Self, Int32, UInt64) -> Unit
 
 #external
 pub type VkAntiLagDataAMD
@@ -21320,7 +21460,20 @@ pub fn VkExternalFencePropertiesKHR::null() -> Self
 
 #external
 pub type VkExternalFormatANDROID
+pub fn VkExternalFormatANDROID::array(Int32) -> Self
+pub fn VkExternalFormatANDROID::as_ptr(Self) -> UInt64
+pub fn VkExternalFormatANDROID::free(Self) -> Unit
+pub fn VkExternalFormatANDROID::from_ptr(UInt64) -> Self
+pub fn VkExternalFormatANDROID::get_externalFormat(Self) -> UInt64
+pub fn VkExternalFormatANDROID::get_externalFormat_at(Self, Int32) -> UInt64
+pub fn VkExternalFormatANDROID::get_pNext(Self) -> UInt64
+pub fn VkExternalFormatANDROID::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkExternalFormatANDROID::new() -> Self
 pub fn VkExternalFormatANDROID::null() -> Self
+pub fn VkExternalFormatANDROID::set_externalFormat(Self, UInt64) -> Unit
+pub fn VkExternalFormatANDROID::set_externalFormat_at(Self, Int32, UInt64) -> Unit
+pub fn VkExternalFormatANDROID::set_pNext(Self, UInt64) -> Unit
+pub fn VkExternalFormatANDROID::set_pNext_at(Self, Int32, UInt64) -> Unit
 
 #external
 pub type VkExternalFormatOHOS
@@ -25276,7 +25429,20 @@ pub fn VkMemoryFdPropertiesKHR::set_pNext_at(Self, Int32, UInt64) -> Unit
 
 #external
 pub type VkMemoryGetAndroidHardwareBufferInfoANDROID
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::array(Int32) -> Self
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::as_ptr(Self) -> UInt64
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::free(Self) -> Unit
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::from_ptr(UInt64) -> Self
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_memory(Self) -> VkDeviceMemory
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_memory_at(Self, Int32) -> VkDeviceMemory
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_pNext(Self) -> UInt64
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::new() -> Self
 pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::null() -> Self
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_memory(Self, VkDeviceMemory) -> Unit
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_memory_at(Self, Int32, VkDeviceMemory) -> Unit
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_pNext(Self, UInt64) -> Unit
+pub fn VkMemoryGetAndroidHardwareBufferInfoANDROID::set_pNext_at(Self, Int32, UInt64) -> Unit
 
 #external
 pub type VkMemoryGetFdInfoKHR
@@ -29900,11 +30066,45 @@ pub fn VkPhysicalDeviceExternalFenceInfoKHR::null() -> Self
 
 #external
 pub type VkPhysicalDeviceExternalFormatResolveFeaturesANDROID
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::array(Int32) -> Self
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::as_ptr(Self) -> UInt64
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::free(Self) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::from_ptr(UInt64) -> Self
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_externalFormatResolve(Self) -> UInt32
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_externalFormatResolve_at(Self, Int32) -> UInt32
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_pNext(Self) -> UInt64
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::new() -> Self
 pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::null() -> Self
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_externalFormatResolve(Self, UInt32) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_externalFormatResolve_at(Self, Int32, UInt32) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_pNext(Self, UInt64) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolveFeaturesANDROID::set_pNext_at(Self, Int32, UInt64) -> Unit
 
 #external
 pub type VkPhysicalDeviceExternalFormatResolvePropertiesANDROID
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::array(Int32) -> Self
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::as_ptr(Self) -> UInt64
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::free(Self) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::from_ptr(UInt64) -> Self
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetX(Self) -> UInt32
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetX_at(Self, Int32) -> UInt32
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetY(Self) -> UInt32
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_externalFormatResolveChromaOffsetY_at(Self, Int32) -> UInt32
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_nullColorAttachmentWithExternalFormatResolve(Self) -> UInt32
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_nullColorAttachmentWithExternalFormatResolve_at(Self, Int32) -> UInt32
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_pNext(Self) -> UInt64
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::get_pNext_at(Self, Int32) -> UInt64
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::new() -> Self
 pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::null() -> Self
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetX(Self, UInt32) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetX_at(Self, Int32, UInt32) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetY(Self, UInt32) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_externalFormatResolveChromaOffsetY_at(Self, Int32, UInt32) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_nullColorAttachmentWithExternalFormatResolve(Self, UInt32) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_nullColorAttachmentWithExternalFormatResolve_at(Self, Int32, UInt32) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_pNext(Self, UInt64) -> Unit
+pub fn VkPhysicalDeviceExternalFormatResolvePropertiesANDROID::set_pNext_at(Self, Int32, UInt64) -> Unit
 
 #external
 pub type VkPhysicalDeviceExternalImageFormatInfo

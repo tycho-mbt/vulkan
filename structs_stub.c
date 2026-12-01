@@ -8,6 +8,8 @@
 #include <windows.h>
 #elif defined(__APPLE__)
 #define VK_USE_PLATFORM_METAL_EXT
+#elif defined(__ANDROID__)
+#define VK_USE_PLATFORM_ANDROID_KHR
 #else
 // Xlib/XCB/Wayland are enabled only where their dev headers exist, so the same
 // tree builds cleanly on minimal/headless systems. vulkan.h pulls WSI headers.
@@ -4729,6 +4731,27 @@ MOONBIT_FFI_EXPORT VkImageUsageFlags tycho_VkSurfaceCapabilitiesKHR_get_supporte
 MOONBIT_FFI_EXPORT void tycho_VkSurfaceCapabilitiesKHR_set_supportedUsageFlags_at(void *p, int32_t i, VkImageUsageFlags v) { ((VkSurfaceCapabilitiesKHR*)p)[i].supportedUsageFlags = v; }
 MOONBIT_FFI_EXPORT VkImageUsageFlags tycho_VkSurfaceCapabilitiesKHR_get_supportedUsageFlags_at(void *p, int32_t i) { return ((VkSurfaceCapabilitiesKHR*)p)[i].supportedUsageFlags; }
 
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidSurfaceCreateInfoKHR_new(void) { VkAndroidSurfaceCreateInfoKHR* s = (VkAndroidSurfaceCreateInfoKHR*)calloc(1, sizeof(VkAndroidSurfaceCreateInfoKHR)); s->sType = VK_STRUCTURE_TYPE_ANDROID_SURFACE_CREATE_INFO_KHR; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidSurfaceCreateInfoKHR_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidSurfaceCreateInfoKHR_array(int32_t n) { VkAndroidSurfaceCreateInfoKHR* a = (VkAndroidSurfaceCreateInfoKHR*)calloc(n, sizeof(VkAndroidSurfaceCreateInfoKHR)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_ANDROID_SURFACE_CREATE_INFO_KHR; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidSurfaceCreateInfoKHR_set_pNext(void *p, void *v) { ((VkAndroidSurfaceCreateInfoKHR*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidSurfaceCreateInfoKHR*)0)->pNext) == sizeof(void*), "tycho ABI: VkAndroidSurfaceCreateInfoKHR.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidSurfaceCreateInfoKHR_get_pNext(void *p) { return (void*)((VkAndroidSurfaceCreateInfoKHR*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidSurfaceCreateInfoKHR_set_pNext_at(void *p, int32_t i, void *v) { ((VkAndroidSurfaceCreateInfoKHR*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidSurfaceCreateInfoKHR_get_pNext_at(void *p, int32_t i) { return (void*)((VkAndroidSurfaceCreateInfoKHR*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidSurfaceCreateInfoKHR_set_flags(void *p, VkAndroidSurfaceCreateFlagsKHR v) { ((VkAndroidSurfaceCreateInfoKHR*)p)->flags = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidSurfaceCreateInfoKHR*)0)->flags) <= 4, "tycho ABI: VkAndroidSurfaceCreateInfoKHR.flags wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkAndroidSurfaceCreateFlagsKHR tycho_VkAndroidSurfaceCreateInfoKHR_get_flags(void *p) { return ((VkAndroidSurfaceCreateInfoKHR*)p)->flags; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidSurfaceCreateInfoKHR_set_flags_at(void *p, int32_t i, VkAndroidSurfaceCreateFlagsKHR v) { ((VkAndroidSurfaceCreateInfoKHR*)p)[i].flags = v; }
+MOONBIT_FFI_EXPORT VkAndroidSurfaceCreateFlagsKHR tycho_VkAndroidSurfaceCreateInfoKHR_get_flags_at(void *p, int32_t i) { return ((VkAndroidSurfaceCreateInfoKHR*)p)[i].flags; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidSurfaceCreateInfoKHR_set_window(void *p, void *v) { ((VkAndroidSurfaceCreateInfoKHR*)p)->window = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidSurfaceCreateInfoKHR*)0)->window) == sizeof(void*), "tycho ABI: VkAndroidSurfaceCreateInfoKHR.window must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidSurfaceCreateInfoKHR_get_window(void *p) { return (void*)((VkAndroidSurfaceCreateInfoKHR*)p)->window; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidSurfaceCreateInfoKHR_set_window_at(void *p, int32_t i, void *v) { ((VkAndroidSurfaceCreateInfoKHR*)p)[i].window = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidSurfaceCreateInfoKHR_get_window_at(void *p, int32_t i) { return (void*)((VkAndroidSurfaceCreateInfoKHR*)p)[i].window; }
+
+#endif
 #if defined(VK_USE_PLATFORM_WAYLAND_KHR)
 MOONBIT_FFI_EXPORT void *tycho_VkWaylandSurfaceCreateInfoKHR_new(void) { VkWaylandSurfaceCreateInfoKHR* s = (VkWaylandSurfaceCreateInfoKHR*)calloc(1, sizeof(VkWaylandSurfaceCreateInfoKHR)); s->sType = VK_STRUCTURE_TYPE_WAYLAND_SURFACE_CREATE_INFO_KHR; return s; }
 MOONBIT_FFI_EXPORT void tycho_VkWaylandSurfaceCreateInfoKHR_free(void *p) { tycho_release_pins(p); free(p); }
@@ -11862,6 +11885,108 @@ MOONBIT_FFI_EXPORT uint32_t tycho_VkPhysicalDevicePCIBusInfoPropertiesEXT_get_pc
 MOONBIT_FFI_EXPORT void tycho_VkPhysicalDevicePCIBusInfoPropertiesEXT_set_pciFunction_at(void *p, int32_t i, uint32_t v) { ((VkPhysicalDevicePCIBusInfoPropertiesEXT*)p)[i].pciFunction = v; }
 MOONBIT_FFI_EXPORT uint32_t tycho_VkPhysicalDevicePCIBusInfoPropertiesEXT_get_pciFunction_at(void *p, int32_t i) { return ((VkPhysicalDevicePCIBusInfoPropertiesEXT*)p)[i].pciFunction; }
 
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferUsageANDROID_new(void) { VkAndroidHardwareBufferUsageANDROID* s = (VkAndroidHardwareBufferUsageANDROID*)calloc(1, sizeof(VkAndroidHardwareBufferUsageANDROID)); s->sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_USAGE_ANDROID; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferUsageANDROID_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferUsageANDROID_array(int32_t n) { VkAndroidHardwareBufferUsageANDROID* a = (VkAndroidHardwareBufferUsageANDROID*)calloc(n, sizeof(VkAndroidHardwareBufferUsageANDROID)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_USAGE_ANDROID; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferUsageANDROID_set_pNext(void *p, void *v) { ((VkAndroidHardwareBufferUsageANDROID*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferUsageANDROID*)0)->pNext) == sizeof(void*), "tycho ABI: VkAndroidHardwareBufferUsageANDROID.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferUsageANDROID_get_pNext(void *p) { return (void*)((VkAndroidHardwareBufferUsageANDROID*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferUsageANDROID_set_pNext_at(void *p, int32_t i, void *v) { ((VkAndroidHardwareBufferUsageANDROID*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferUsageANDROID_get_pNext_at(void *p, int32_t i) { return (void*)((VkAndroidHardwareBufferUsageANDROID*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferUsageANDROID_set_androidHardwareBufferUsage(void *p, uint64_t v) { ((VkAndroidHardwareBufferUsageANDROID*)p)->androidHardwareBufferUsage = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferUsageANDROID*)0)->androidHardwareBufferUsage) <= 8, "tycho ABI: VkAndroidHardwareBufferUsageANDROID.androidHardwareBufferUsage wider than its MoonBit type");
+MOONBIT_FFI_EXPORT uint64_t tycho_VkAndroidHardwareBufferUsageANDROID_get_androidHardwareBufferUsage(void *p) { return ((VkAndroidHardwareBufferUsageANDROID*)p)->androidHardwareBufferUsage; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferUsageANDROID_set_androidHardwareBufferUsage_at(void *p, int32_t i, uint64_t v) { ((VkAndroidHardwareBufferUsageANDROID*)p)[i].androidHardwareBufferUsage = v; }
+MOONBIT_FFI_EXPORT uint64_t tycho_VkAndroidHardwareBufferUsageANDROID_get_androidHardwareBufferUsage_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferUsageANDROID*)p)[i].androidHardwareBufferUsage; }
+
+#endif
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferPropertiesANDROID_new(void) { VkAndroidHardwareBufferPropertiesANDROID* s = (VkAndroidHardwareBufferPropertiesANDROID*)calloc(1, sizeof(VkAndroidHardwareBufferPropertiesANDROID)); s->sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_PROPERTIES_ANDROID; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferPropertiesANDROID_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferPropertiesANDROID_array(int32_t n) { VkAndroidHardwareBufferPropertiesANDROID* a = (VkAndroidHardwareBufferPropertiesANDROID*)calloc(n, sizeof(VkAndroidHardwareBufferPropertiesANDROID)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_PROPERTIES_ANDROID; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferPropertiesANDROID_set_pNext(void *p, void *v) { ((VkAndroidHardwareBufferPropertiesANDROID*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferPropertiesANDROID*)0)->pNext) == sizeof(void*), "tycho ABI: VkAndroidHardwareBufferPropertiesANDROID.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferPropertiesANDROID_get_pNext(void *p) { return (void*)((VkAndroidHardwareBufferPropertiesANDROID*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferPropertiesANDROID_set_pNext_at(void *p, int32_t i, void *v) { ((VkAndroidHardwareBufferPropertiesANDROID*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferPropertiesANDROID_get_pNext_at(void *p, int32_t i) { return (void*)((VkAndroidHardwareBufferPropertiesANDROID*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferPropertiesANDROID_set_allocationSize(void *p, VkDeviceSize v) { ((VkAndroidHardwareBufferPropertiesANDROID*)p)->allocationSize = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferPropertiesANDROID*)0)->allocationSize) <= 8, "tycho ABI: VkAndroidHardwareBufferPropertiesANDROID.allocationSize wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkDeviceSize tycho_VkAndroidHardwareBufferPropertiesANDROID_get_allocationSize(void *p) { return ((VkAndroidHardwareBufferPropertiesANDROID*)p)->allocationSize; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferPropertiesANDROID_set_allocationSize_at(void *p, int32_t i, VkDeviceSize v) { ((VkAndroidHardwareBufferPropertiesANDROID*)p)[i].allocationSize = v; }
+MOONBIT_FFI_EXPORT VkDeviceSize tycho_VkAndroidHardwareBufferPropertiesANDROID_get_allocationSize_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferPropertiesANDROID*)p)[i].allocationSize; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferPropertiesANDROID_set_memoryTypeBits(void *p, uint32_t v) { ((VkAndroidHardwareBufferPropertiesANDROID*)p)->memoryTypeBits = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferPropertiesANDROID*)0)->memoryTypeBits) <= 4, "tycho ABI: VkAndroidHardwareBufferPropertiesANDROID.memoryTypeBits wider than its MoonBit type");
+MOONBIT_FFI_EXPORT uint32_t tycho_VkAndroidHardwareBufferPropertiesANDROID_get_memoryTypeBits(void *p) { return ((VkAndroidHardwareBufferPropertiesANDROID*)p)->memoryTypeBits; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferPropertiesANDROID_set_memoryTypeBits_at(void *p, int32_t i, uint32_t v) { ((VkAndroidHardwareBufferPropertiesANDROID*)p)[i].memoryTypeBits = v; }
+MOONBIT_FFI_EXPORT uint32_t tycho_VkAndroidHardwareBufferPropertiesANDROID_get_memoryTypeBits_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferPropertiesANDROID*)p)[i].memoryTypeBits; }
+
+#endif
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_new(void) { VkMemoryGetAndroidHardwareBufferInfoANDROID* s = (VkMemoryGetAndroidHardwareBufferInfoANDROID*)calloc(1, sizeof(VkMemoryGetAndroidHardwareBufferInfoANDROID)); s->sType = VK_STRUCTURE_TYPE_MEMORY_GET_ANDROID_HARDWARE_BUFFER_INFO_ANDROID; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_array(int32_t n) { VkMemoryGetAndroidHardwareBufferInfoANDROID* a = (VkMemoryGetAndroidHardwareBufferInfoANDROID*)calloc(n, sizeof(VkMemoryGetAndroidHardwareBufferInfoANDROID)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_MEMORY_GET_ANDROID_HARDWARE_BUFFER_INFO_ANDROID; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_set_pNext(void *p, void *v) { ((VkMemoryGetAndroidHardwareBufferInfoANDROID*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkMemoryGetAndroidHardwareBufferInfoANDROID*)0)->pNext) == sizeof(void*), "tycho ABI: VkMemoryGetAndroidHardwareBufferInfoANDROID.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_get_pNext(void *p) { return (void*)((VkMemoryGetAndroidHardwareBufferInfoANDROID*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_set_pNext_at(void *p, int32_t i, void *v) { ((VkMemoryGetAndroidHardwareBufferInfoANDROID*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_get_pNext_at(void *p, int32_t i) { return (void*)((VkMemoryGetAndroidHardwareBufferInfoANDROID*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_set_memory(void *p, void *v) { ((VkMemoryGetAndroidHardwareBufferInfoANDROID*)p)->memory = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkMemoryGetAndroidHardwareBufferInfoANDROID*)0)->memory) == sizeof(void*), "tycho ABI: VkMemoryGetAndroidHardwareBufferInfoANDROID.memory must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_get_memory(void *p) { return (void*)((VkMemoryGetAndroidHardwareBufferInfoANDROID*)p)->memory; }
+MOONBIT_FFI_EXPORT void tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_set_memory_at(void *p, int32_t i, void *v) { ((VkMemoryGetAndroidHardwareBufferInfoANDROID*)p)[i].memory = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkMemoryGetAndroidHardwareBufferInfoANDROID_get_memory_at(void *p, int32_t i) { return (void*)((VkMemoryGetAndroidHardwareBufferInfoANDROID*)p)[i].memory; }
+
+#endif
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_new(void) { VkAndroidHardwareBufferFormatPropertiesANDROID* s = (VkAndroidHardwareBufferFormatPropertiesANDROID*)calloc(1, sizeof(VkAndroidHardwareBufferFormatPropertiesANDROID)); s->sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_FORMAT_PROPERTIES_ANDROID; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_array(int32_t n) { VkAndroidHardwareBufferFormatPropertiesANDROID* a = (VkAndroidHardwareBufferFormatPropertiesANDROID*)calloc(n, sizeof(VkAndroidHardwareBufferFormatPropertiesANDROID)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_FORMAT_PROPERTIES_ANDROID; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_pNext(void *p, void *v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)0)->pNext) == sizeof(void*), "tycho ABI: VkAndroidHardwareBufferFormatPropertiesANDROID.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_pNext(void *p) { return (void*)((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_pNext_at(void *p, int32_t i, void *v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_pNext_at(void *p, int32_t i) { return (void*)((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_format(void *p, VkFormat v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->format = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)0)->format) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatPropertiesANDROID.format wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkFormat tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_format(void *p) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->format; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_format_at(void *p, int32_t i, VkFormat v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].format = v; }
+MOONBIT_FFI_EXPORT VkFormat tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_format_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].format; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_externalFormat(void *p, uint64_t v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->externalFormat = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)0)->externalFormat) <= 8, "tycho ABI: VkAndroidHardwareBufferFormatPropertiesANDROID.externalFormat wider than its MoonBit type");
+MOONBIT_FFI_EXPORT uint64_t tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_externalFormat(void *p) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->externalFormat; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_externalFormat_at(void *p, int32_t i, uint64_t v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].externalFormat = v; }
+MOONBIT_FFI_EXPORT uint64_t tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_externalFormat_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].externalFormat; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_formatFeatures(void *p, VkFormatFeatureFlags v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->formatFeatures = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)0)->formatFeatures) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatPropertiesANDROID.formatFeatures wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkFormatFeatureFlags tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_formatFeatures(void *p) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->formatFeatures; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_formatFeatures_at(void *p, int32_t i, VkFormatFeatureFlags v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].formatFeatures = v; }
+MOONBIT_FFI_EXPORT VkFormatFeatureFlags tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_formatFeatures_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].formatFeatures; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_samplerYcbcrConversionComponents(void *p, const void *src) { memcpy(&((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->samplerYcbcrConversionComponents, src, sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->samplerYcbcrConversionComponents)); }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_samplerYcbcrConversionComponents_at(void *p, int32_t i, const void *src) { memcpy(&((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].samplerYcbcrConversionComponents, src, sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].samplerYcbcrConversionComponents)); }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_samplerYcbcrConversionComponents(void *p) { return &((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->samplerYcbcrConversionComponents; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYcbcrModel(void *p, VkSamplerYcbcrModelConversion v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->suggestedYcbcrModel = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)0)->suggestedYcbcrModel) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatPropertiesANDROID.suggestedYcbcrModel wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkSamplerYcbcrModelConversion tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYcbcrModel(void *p) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->suggestedYcbcrModel; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYcbcrModel_at(void *p, int32_t i, VkSamplerYcbcrModelConversion v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].suggestedYcbcrModel = v; }
+MOONBIT_FFI_EXPORT VkSamplerYcbcrModelConversion tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYcbcrModel_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].suggestedYcbcrModel; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYcbcrRange(void *p, VkSamplerYcbcrRange v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->suggestedYcbcrRange = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)0)->suggestedYcbcrRange) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatPropertiesANDROID.suggestedYcbcrRange wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkSamplerYcbcrRange tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYcbcrRange(void *p) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->suggestedYcbcrRange; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYcbcrRange_at(void *p, int32_t i, VkSamplerYcbcrRange v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].suggestedYcbcrRange = v; }
+MOONBIT_FFI_EXPORT VkSamplerYcbcrRange tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYcbcrRange_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].suggestedYcbcrRange; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedXChromaOffset(void *p, VkChromaLocation v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->suggestedXChromaOffset = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)0)->suggestedXChromaOffset) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatPropertiesANDROID.suggestedXChromaOffset wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedXChromaOffset(void *p) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->suggestedXChromaOffset; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedXChromaOffset_at(void *p, int32_t i, VkChromaLocation v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].suggestedXChromaOffset = v; }
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedXChromaOffset_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].suggestedXChromaOffset; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYChromaOffset(void *p, VkChromaLocation v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->suggestedYChromaOffset = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatPropertiesANDROID*)0)->suggestedYChromaOffset) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatPropertiesANDROID.suggestedYChromaOffset wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYChromaOffset(void *p) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)->suggestedYChromaOffset; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_set_suggestedYChromaOffset_at(void *p, int32_t i, VkChromaLocation v) { ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].suggestedYChromaOffset = v; }
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkAndroidHardwareBufferFormatPropertiesANDROID_get_suggestedYChromaOffset_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatPropertiesANDROID*)p)[i].suggestedYChromaOffset; }
+
+#endif
 MOONBIT_FFI_EXPORT void *tycho_VkCommandBufferInheritanceConditionalRenderingInfoEXT_new(void) { VkCommandBufferInheritanceConditionalRenderingInfoEXT* s = (VkCommandBufferInheritanceConditionalRenderingInfoEXT*)calloc(1, sizeof(VkCommandBufferInheritanceConditionalRenderingInfoEXT)); s->sType = VK_STRUCTURE_TYPE_COMMAND_BUFFER_INHERITANCE_CONDITIONAL_RENDERING_INFO_EXT; return s; }
 MOONBIT_FFI_EXPORT void tycho_VkCommandBufferInheritanceConditionalRenderingInfoEXT_free(void *p) { tycho_release_pins(p); free(p); }
 MOONBIT_FFI_EXPORT void *tycho_VkCommandBufferInheritanceConditionalRenderingInfoEXT_array(int32_t n) { VkCommandBufferInheritanceConditionalRenderingInfoEXT* a = (VkCommandBufferInheritanceConditionalRenderingInfoEXT*)calloc(n, sizeof(VkCommandBufferInheritanceConditionalRenderingInfoEXT)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_COMMAND_BUFFER_INHERITANCE_CONDITIONAL_RENDERING_INFO_EXT; return a; }
@@ -11876,6 +12001,22 @@ MOONBIT_FFI_EXPORT VkBool32 tycho_VkCommandBufferInheritanceConditionalRendering
 MOONBIT_FFI_EXPORT void tycho_VkCommandBufferInheritanceConditionalRenderingInfoEXT_set_conditionalRenderingEnable_at(void *p, int32_t i, VkBool32 v) { ((VkCommandBufferInheritanceConditionalRenderingInfoEXT*)p)[i].conditionalRenderingEnable = v; }
 MOONBIT_FFI_EXPORT VkBool32 tycho_VkCommandBufferInheritanceConditionalRenderingInfoEXT_get_conditionalRenderingEnable_at(void *p, int32_t i) { return ((VkCommandBufferInheritanceConditionalRenderingInfoEXT*)p)[i].conditionalRenderingEnable; }
 
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkExternalFormatANDROID_new(void) { VkExternalFormatANDROID* s = (VkExternalFormatANDROID*)calloc(1, sizeof(VkExternalFormatANDROID)); s->sType = VK_STRUCTURE_TYPE_EXTERNAL_FORMAT_ANDROID; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkExternalFormatANDROID_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkExternalFormatANDROID_array(int32_t n) { VkExternalFormatANDROID* a = (VkExternalFormatANDROID*)calloc(n, sizeof(VkExternalFormatANDROID)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_EXTERNAL_FORMAT_ANDROID; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkExternalFormatANDROID_set_pNext(void *p, void *v) { ((VkExternalFormatANDROID*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkExternalFormatANDROID*)0)->pNext) == sizeof(void*), "tycho ABI: VkExternalFormatANDROID.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkExternalFormatANDROID_get_pNext(void *p) { return (void*)((VkExternalFormatANDROID*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkExternalFormatANDROID_set_pNext_at(void *p, int32_t i, void *v) { ((VkExternalFormatANDROID*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkExternalFormatANDROID_get_pNext_at(void *p, int32_t i) { return (void*)((VkExternalFormatANDROID*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkExternalFormatANDROID_set_externalFormat(void *p, uint64_t v) { ((VkExternalFormatANDROID*)p)->externalFormat = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkExternalFormatANDROID*)0)->externalFormat) <= 8, "tycho ABI: VkExternalFormatANDROID.externalFormat wider than its MoonBit type");
+MOONBIT_FFI_EXPORT uint64_t tycho_VkExternalFormatANDROID_get_externalFormat(void *p) { return ((VkExternalFormatANDROID*)p)->externalFormat; }
+MOONBIT_FFI_EXPORT void tycho_VkExternalFormatANDROID_set_externalFormat_at(void *p, int32_t i, uint64_t v) { ((VkExternalFormatANDROID*)p)[i].externalFormat = v; }
+MOONBIT_FFI_EXPORT uint64_t tycho_VkExternalFormatANDROID_get_externalFormat_at(void *p, int32_t i) { return ((VkExternalFormatANDROID*)p)[i].externalFormat; }
+
+#endif
 MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDevice8BitStorageFeatures_new(void) { VkPhysicalDevice8BitStorageFeatures* s = (VkPhysicalDevice8BitStorageFeatures*)calloc(1, sizeof(VkPhysicalDevice8BitStorageFeatures)); s->sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_8BIT_STORAGE_FEATURES; return s; }
 MOONBIT_FFI_EXPORT void tycho_VkPhysicalDevice8BitStorageFeatures_free(void *p) { tycho_release_pins(p); free(p); }
 MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDevice8BitStorageFeatures_array(int32_t n) { VkPhysicalDevice8BitStorageFeatures* a = (VkPhysicalDevice8BitStorageFeatures*)calloc(n, sizeof(VkPhysicalDevice8BitStorageFeatures)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_8BIT_STORAGE_FEATURES; return a; }
@@ -24276,6 +24417,55 @@ MOONBIT_FFI_EXPORT VkFormatFeatureFlags2 tycho_VkDrmFormatModifierProperties2EXT
 MOONBIT_FFI_EXPORT void tycho_VkDrmFormatModifierProperties2EXT_set_drmFormatModifierTilingFeatures_at(void *p, int32_t i, VkFormatFeatureFlags2 v) { ((VkDrmFormatModifierProperties2EXT*)p)[i].drmFormatModifierTilingFeatures = v; }
 MOONBIT_FFI_EXPORT VkFormatFeatureFlags2 tycho_VkDrmFormatModifierProperties2EXT_get_drmFormatModifierTilingFeatures_at(void *p, int32_t i) { return ((VkDrmFormatModifierProperties2EXT*)p)[i].drmFormatModifierTilingFeatures; }
 
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_new(void) { VkAndroidHardwareBufferFormatProperties2ANDROID* s = (VkAndroidHardwareBufferFormatProperties2ANDROID*)calloc(1, sizeof(VkAndroidHardwareBufferFormatProperties2ANDROID)); s->sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_FORMAT_PROPERTIES_2_ANDROID; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_array(int32_t n) { VkAndroidHardwareBufferFormatProperties2ANDROID* a = (VkAndroidHardwareBufferFormatProperties2ANDROID*)calloc(n, sizeof(VkAndroidHardwareBufferFormatProperties2ANDROID)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_FORMAT_PROPERTIES_2_ANDROID; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_pNext(void *p, void *v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)0)->pNext) == sizeof(void*), "tycho ABI: VkAndroidHardwareBufferFormatProperties2ANDROID.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_pNext(void *p) { return (void*)((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_pNext_at(void *p, int32_t i, void *v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_pNext_at(void *p, int32_t i) { return (void*)((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_format(void *p, VkFormat v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->format = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)0)->format) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatProperties2ANDROID.format wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkFormat tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_format(void *p) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->format; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_format_at(void *p, int32_t i, VkFormat v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].format = v; }
+MOONBIT_FFI_EXPORT VkFormat tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_format_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].format; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_externalFormat(void *p, uint64_t v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->externalFormat = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)0)->externalFormat) <= 8, "tycho ABI: VkAndroidHardwareBufferFormatProperties2ANDROID.externalFormat wider than its MoonBit type");
+MOONBIT_FFI_EXPORT uint64_t tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_externalFormat(void *p) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->externalFormat; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_externalFormat_at(void *p, int32_t i, uint64_t v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].externalFormat = v; }
+MOONBIT_FFI_EXPORT uint64_t tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_externalFormat_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].externalFormat; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_formatFeatures(void *p, VkFormatFeatureFlags2 v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->formatFeatures = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)0)->formatFeatures) <= 8, "tycho ABI: VkAndroidHardwareBufferFormatProperties2ANDROID.formatFeatures wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkFormatFeatureFlags2 tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_formatFeatures(void *p) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->formatFeatures; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_formatFeatures_at(void *p, int32_t i, VkFormatFeatureFlags2 v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].formatFeatures = v; }
+MOONBIT_FFI_EXPORT VkFormatFeatureFlags2 tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_formatFeatures_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].formatFeatures; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_samplerYcbcrConversionComponents(void *p, const void *src) { memcpy(&((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->samplerYcbcrConversionComponents, src, sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->samplerYcbcrConversionComponents)); }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_samplerYcbcrConversionComponents_at(void *p, int32_t i, const void *src) { memcpy(&((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].samplerYcbcrConversionComponents, src, sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].samplerYcbcrConversionComponents)); }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_samplerYcbcrConversionComponents(void *p) { return &((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->samplerYcbcrConversionComponents; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYcbcrModel(void *p, VkSamplerYcbcrModelConversion v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->suggestedYcbcrModel = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)0)->suggestedYcbcrModel) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatProperties2ANDROID.suggestedYcbcrModel wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkSamplerYcbcrModelConversion tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYcbcrModel(void *p) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->suggestedYcbcrModel; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYcbcrModel_at(void *p, int32_t i, VkSamplerYcbcrModelConversion v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].suggestedYcbcrModel = v; }
+MOONBIT_FFI_EXPORT VkSamplerYcbcrModelConversion tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYcbcrModel_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].suggestedYcbcrModel; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYcbcrRange(void *p, VkSamplerYcbcrRange v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->suggestedYcbcrRange = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)0)->suggestedYcbcrRange) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatProperties2ANDROID.suggestedYcbcrRange wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkSamplerYcbcrRange tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYcbcrRange(void *p) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->suggestedYcbcrRange; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYcbcrRange_at(void *p, int32_t i, VkSamplerYcbcrRange v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].suggestedYcbcrRange = v; }
+MOONBIT_FFI_EXPORT VkSamplerYcbcrRange tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYcbcrRange_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].suggestedYcbcrRange; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedXChromaOffset(void *p, VkChromaLocation v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->suggestedXChromaOffset = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)0)->suggestedXChromaOffset) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatProperties2ANDROID.suggestedXChromaOffset wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedXChromaOffset(void *p) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->suggestedXChromaOffset; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedXChromaOffset_at(void *p, int32_t i, VkChromaLocation v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].suggestedXChromaOffset = v; }
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedXChromaOffset_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].suggestedXChromaOffset; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYChromaOffset(void *p, VkChromaLocation v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->suggestedYChromaOffset = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatProperties2ANDROID*)0)->suggestedYChromaOffset) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatProperties2ANDROID.suggestedYChromaOffset wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYChromaOffset(void *p) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)->suggestedYChromaOffset; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_set_suggestedYChromaOffset_at(void *p, int32_t i, VkChromaLocation v) { ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].suggestedYChromaOffset = v; }
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkAndroidHardwareBufferFormatProperties2ANDROID_get_suggestedYChromaOffset_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatProperties2ANDROID*)p)[i].suggestedYChromaOffset; }
+
+#endif
 MOONBIT_FFI_EXPORT void *tycho_VkPipelineRenderingCreateInfo_new(void) { VkPipelineRenderingCreateInfo* s = (VkPipelineRenderingCreateInfo*)calloc(1, sizeof(VkPipelineRenderingCreateInfo)); s->sType = VK_STRUCTURE_TYPE_PIPELINE_RENDERING_CREATE_INFO; return s; }
 MOONBIT_FFI_EXPORT void tycho_VkPipelineRenderingCreateInfo_free(void *p) { tycho_release_pins(p); free(p); }
 MOONBIT_FFI_EXPORT void *tycho_VkPipelineRenderingCreateInfo_array(int32_t n) { VkPipelineRenderingCreateInfo* a = (VkPipelineRenderingCreateInfo*)calloc(n, sizeof(VkPipelineRenderingCreateInfo)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_PIPELINE_RENDERING_CREATE_INFO; return a; }
@@ -28705,6 +28895,64 @@ MOONBIT_FFI_EXPORT VkBool32 tycho_VkPhysicalDevicePerStageDescriptorSetFeaturesN
 MOONBIT_FFI_EXPORT void tycho_VkPhysicalDevicePerStageDescriptorSetFeaturesNV_set_dynamicPipelineLayout_at(void *p, int32_t i, VkBool32 v) { ((VkPhysicalDevicePerStageDescriptorSetFeaturesNV*)p)[i].dynamicPipelineLayout = v; }
 MOONBIT_FFI_EXPORT VkBool32 tycho_VkPhysicalDevicePerStageDescriptorSetFeaturesNV_get_dynamicPipelineLayout_at(void *p, int32_t i) { return ((VkPhysicalDevicePerStageDescriptorSetFeaturesNV*)p)[i].dynamicPipelineLayout; }
 
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_new(void) { VkPhysicalDeviceExternalFormatResolveFeaturesANDROID* s = (VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)calloc(1, sizeof(VkPhysicalDeviceExternalFormatResolveFeaturesANDROID)); s->sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_EXTERNAL_FORMAT_RESOLVE_FEATURES_ANDROID; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_array(int32_t n) { VkPhysicalDeviceExternalFormatResolveFeaturesANDROID* a = (VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)calloc(n, sizeof(VkPhysicalDeviceExternalFormatResolveFeaturesANDROID)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_EXTERNAL_FORMAT_RESOLVE_FEATURES_ANDROID; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_set_pNext(void *p, void *v) { ((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)0)->pNext) == sizeof(void*), "tycho ABI: VkPhysicalDeviceExternalFormatResolveFeaturesANDROID.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_get_pNext(void *p) { return (void*)((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_set_pNext_at(void *p, int32_t i, void *v) { ((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_get_pNext_at(void *p, int32_t i) { return (void*)((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_set_externalFormatResolve(void *p, VkBool32 v) { ((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)p)->externalFormatResolve = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)0)->externalFormatResolve) <= 4, "tycho ABI: VkPhysicalDeviceExternalFormatResolveFeaturesANDROID.externalFormatResolve wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkBool32 tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_get_externalFormatResolve(void *p) { return ((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)p)->externalFormatResolve; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_set_externalFormatResolve_at(void *p, int32_t i, VkBool32 v) { ((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)p)[i].externalFormatResolve = v; }
+MOONBIT_FFI_EXPORT VkBool32 tycho_VkPhysicalDeviceExternalFormatResolveFeaturesANDROID_get_externalFormatResolve_at(void *p, int32_t i) { return ((VkPhysicalDeviceExternalFormatResolveFeaturesANDROID*)p)[i].externalFormatResolve; }
+
+#endif
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_new(void) { VkPhysicalDeviceExternalFormatResolvePropertiesANDROID* s = (VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)calloc(1, sizeof(VkPhysicalDeviceExternalFormatResolvePropertiesANDROID)); s->sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_EXTERNAL_FORMAT_RESOLVE_PROPERTIES_ANDROID; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_array(int32_t n) { VkPhysicalDeviceExternalFormatResolvePropertiesANDROID* a = (VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)calloc(n, sizeof(VkPhysicalDeviceExternalFormatResolvePropertiesANDROID)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_EXTERNAL_FORMAT_RESOLVE_PROPERTIES_ANDROID; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_pNext(void *p, void *v) { ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)0)->pNext) == sizeof(void*), "tycho ABI: VkPhysicalDeviceExternalFormatResolvePropertiesANDROID.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_pNext(void *p) { return (void*)((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_pNext_at(void *p, int32_t i, void *v) { ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_pNext_at(void *p, int32_t i) { return (void*)((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_nullColorAttachmentWithExternalFormatResolve(void *p, VkBool32 v) { ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)->nullColorAttachmentWithExternalFormatResolve = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)0)->nullColorAttachmentWithExternalFormatResolve) <= 4, "tycho ABI: VkPhysicalDeviceExternalFormatResolvePropertiesANDROID.nullColorAttachmentWithExternalFormatResolve wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkBool32 tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_nullColorAttachmentWithExternalFormatResolve(void *p) { return ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)->nullColorAttachmentWithExternalFormatResolve; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_nullColorAttachmentWithExternalFormatResolve_at(void *p, int32_t i, VkBool32 v) { ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)[i].nullColorAttachmentWithExternalFormatResolve = v; }
+MOONBIT_FFI_EXPORT VkBool32 tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_nullColorAttachmentWithExternalFormatResolve_at(void *p, int32_t i) { return ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)[i].nullColorAttachmentWithExternalFormatResolve; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_externalFormatResolveChromaOffsetX(void *p, VkChromaLocation v) { ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)->externalFormatResolveChromaOffsetX = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)0)->externalFormatResolveChromaOffsetX) <= 4, "tycho ABI: VkPhysicalDeviceExternalFormatResolvePropertiesANDROID.externalFormatResolveChromaOffsetX wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_externalFormatResolveChromaOffsetX(void *p) { return ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)->externalFormatResolveChromaOffsetX; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_externalFormatResolveChromaOffsetX_at(void *p, int32_t i, VkChromaLocation v) { ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)[i].externalFormatResolveChromaOffsetX = v; }
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_externalFormatResolveChromaOffsetX_at(void *p, int32_t i) { return ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)[i].externalFormatResolveChromaOffsetX; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_externalFormatResolveChromaOffsetY(void *p, VkChromaLocation v) { ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)->externalFormatResolveChromaOffsetY = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)0)->externalFormatResolveChromaOffsetY) <= 4, "tycho ABI: VkPhysicalDeviceExternalFormatResolvePropertiesANDROID.externalFormatResolveChromaOffsetY wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_externalFormatResolveChromaOffsetY(void *p) { return ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)->externalFormatResolveChromaOffsetY; }
+MOONBIT_FFI_EXPORT void tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_set_externalFormatResolveChromaOffsetY_at(void *p, int32_t i, VkChromaLocation v) { ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)[i].externalFormatResolveChromaOffsetY = v; }
+MOONBIT_FFI_EXPORT VkChromaLocation tycho_VkPhysicalDeviceExternalFormatResolvePropertiesANDROID_get_externalFormatResolveChromaOffsetY_at(void *p, int32_t i) { return ((VkPhysicalDeviceExternalFormatResolvePropertiesANDROID*)p)[i].externalFormatResolveChromaOffsetY; }
+
+#endif
+#if defined(VK_USE_PLATFORM_ANDROID_KHR)
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_new(void) { VkAndroidHardwareBufferFormatResolvePropertiesANDROID* s = (VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)calloc(1, sizeof(VkAndroidHardwareBufferFormatResolvePropertiesANDROID)); s->sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_FORMAT_RESOLVE_PROPERTIES_ANDROID; return s; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_free(void *p) { tycho_release_pins(p); free(p); }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_array(int32_t n) { VkAndroidHardwareBufferFormatResolvePropertiesANDROID* a = (VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)calloc(n, sizeof(VkAndroidHardwareBufferFormatResolvePropertiesANDROID)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_ANDROID_HARDWARE_BUFFER_FORMAT_RESOLVE_PROPERTIES_ANDROID; return a; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_set_pNext(void *p, void *v) { ((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)p)->pNext = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)0)->pNext) == sizeof(void*), "tycho ABI: VkAndroidHardwareBufferFormatResolvePropertiesANDROID.pNext must be pointer-sized");
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_get_pNext(void *p) { return (void*)((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)p)->pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_set_pNext_at(void *p, int32_t i, void *v) { ((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)p)[i].pNext = v; }
+MOONBIT_FFI_EXPORT void *tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_get_pNext_at(void *p, int32_t i) { return (void*)((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)p)[i].pNext; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_set_colorAttachmentFormat(void *p, VkFormat v) { ((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)p)->colorAttachmentFormat = v; }
+TYCHO_STATIC_ASSERT(sizeof(((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)0)->colorAttachmentFormat) <= 4, "tycho ABI: VkAndroidHardwareBufferFormatResolvePropertiesANDROID.colorAttachmentFormat wider than its MoonBit type");
+MOONBIT_FFI_EXPORT VkFormat tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_get_colorAttachmentFormat(void *p) { return ((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)p)->colorAttachmentFormat; }
+MOONBIT_FFI_EXPORT void tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_set_colorAttachmentFormat_at(void *p, int32_t i, VkFormat v) { ((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)p)[i].colorAttachmentFormat = v; }
+MOONBIT_FFI_EXPORT VkFormat tycho_VkAndroidHardwareBufferFormatResolvePropertiesANDROID_get_colorAttachmentFormat_at(void *p, int32_t i) { return ((VkAndroidHardwareBufferFormatResolvePropertiesANDROID*)p)[i].colorAttachmentFormat; }
+
+#endif
 MOONBIT_FFI_EXPORT void *tycho_VkLatencySleepModeInfoNV_new(void) { VkLatencySleepModeInfoNV* s = (VkLatencySleepModeInfoNV*)calloc(1, sizeof(VkLatencySleepModeInfoNV)); s->sType = VK_STRUCTURE_TYPE_LATENCY_SLEEP_MODE_INFO_NV; return s; }
 MOONBIT_FFI_EXPORT void tycho_VkLatencySleepModeInfoNV_free(void *p) { tycho_release_pins(p); free(p); }
 MOONBIT_FFI_EXPORT void *tycho_VkLatencySleepModeInfoNV_array(int32_t n) { VkLatencySleepModeInfoNV* a = (VkLatencySleepModeInfoNV*)calloc(n, sizeof(VkLatencySleepModeInfoNV)); for (int32_t i = 0; i < n; i++) a[i].sType = VK_STRUCTURE_TYPE_LATENCY_SLEEP_MODE_INFO_NV; return a; }
