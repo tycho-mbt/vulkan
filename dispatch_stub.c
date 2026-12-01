@@ -10,6 +10,7 @@
 #include <dlfcn.h>
 #endif
 #include <stdlib.h>
+#include <string.h>
 #include "include/vulkan/vulkan.h"
 #include "moonbit.h"
 
@@ -81,8 +82,25 @@ void *tycho_vk_gdpa(VkDevice dev, const char *name) {
   if (!g_tycho_gdpa) {
     g_tycho_gdpa = (PFN_vkGetDeviceProcAddr)g_tycho_gipa(VK_NULL_HANDLE, "vkGetDeviceProcAddr");
   }
-  if (g_tycho_gdpa && dev != VK_NULL_HANDLE) return (void *)g_tycho_gdpa(dev, name);
-  return (void *)g_tycho_gipa(g_tycho_last_inst, name);
+  void *fn = NULL;
+  if (g_tycho_gdpa && dev != VK_NULL_HANDLE) fn = (void *)g_tycho_gdpa(dev, name);
+  if (!fn) fn = (void *)g_tycho_gipa(g_tycho_last_inst, name);
+  // Vulkan 1.1/1.2 fallback: a 1.3-promoted core entry point may only exist under
+  // its KHR alias on older devices (vkCmdPipelineBarrier2 -> ...KHR, vkQueueSubmit2,
+  // vkCmdBeginRendering, ...). Retry with the suffix when the core name is NULL.
+  if (!fn && name) {
+    size_t n = strlen(name);
+    if (n < 3 || strcmp(name + n - 3, "KHR") != 0) {
+      char khr[128];
+      if (n + 4 < sizeof(khr)) {
+        memcpy(khr, name, n);
+        memcpy(khr + n, "KHR", 4);
+        if (g_tycho_gdpa && dev != VK_NULL_HANDLE) fn = (void *)g_tycho_gdpa(dev, khr);
+        if (!fn) fn = (void *)g_tycho_gipa(g_tycho_last_inst, khr);
+      }
+    }
+  }
+  return fn;
 }
 
 MOONBIT_FFI_EXPORT void *tycho_entry_vkGetInstanceProcAddr(VkInstance inst, const char *pName) {
